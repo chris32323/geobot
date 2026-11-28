@@ -467,6 +467,19 @@
         "Acropolis, Athens, Greece",
         "Kenmare, Ring of Kerry, Ireland"
       ]
+    },
+    {
+      "date": "2026-11-28T22:32:56+00:00",
+      "media_id": "18418021141093898",
+      "permalink": "https://www.instagram.com/reel/DgTVmqrC1IC/",
+      "location_ids": [
+        "alhambra-es",
+        "miami-us"
+      ],
+      "places": [
+        "Alhambra, Granada, Spain",
+        "Miami Beach, USA"
+      ]
     }
   ],
   "no_coverage": {

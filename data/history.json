@@ -480,6 +480,19 @@
         "Alhambra, Granada, Spain",
         "Miami Beach, USA"
       ]
+    },
+    {
+      "date": "2026-11-29T22:43:30+00:00",
+      "media_id": "18000831161834200",
+      "permalink": "https://www.instagram.com/reel/DgV7jByKp4D/",
+      "location_ids": [
+        "budapest-hu",
+        "saopaulo-br"
+      ],
+      "places": [
+        "Parliament, Budapest, Hungary",
+        "São Paulo, Brazil"
+      ]
     }
   ],
   "no_coverage": {
@@ -525,6 +538,7 @@
     "lapland-fi": "2026-11-26",
     "wellington-nz": "2026-11-26",
     "shirakawa-jp": "2026-11-27",
-    "rushmore-us": "2026-11-28"
+    "rushmore-us": "2026-11-28",
+    "jeju-kr": "2026-11-29"
   }
 }
